@@ -64,7 +64,6 @@ public class Vacation {
     @Column(name = "batch_id")
     private Integer batchId;
 
-    // ✅ JPA requires a no-args constructor
     public Vacation() {
     }
 
